@@ -1,0 +1,130 @@
+{
+  "item": {
+    "id": "bandkit_pack",
+    "restype": "canopus",
+    "name": "BandKit 卡包",
+    "description": "把手环卡包里的卡面换成自己导入的图喵!\n模块只管接管读图，卡图放在单独的 .bpack 包里。手机上用 BandKit 助手把包发给手环，手环里打开「资源包」点一下就能换，不用重启，也不用重装模块，换卡面只换包喵!\n不想用了，在手环里点「卸载当前包」，卡面回到原厂，但功能不完整，可能出现没有返回原厂的情况喵o(╥﹏╥)o\n支持固件喵：小米手环 10　3.1.28 / 3.1.33小米手环 11　4.100.139 / 4.100.155 / 4.100.179 / 4.100.230\n资源包用配套的 BandKit 助手导入喵!",
+    "preview": [
+      "media/1000008615.png",
+      "media/1000008616.png"
+    ],
+    "icon": "media/1000008617.webp",
+    "cover": "media/1000008615.png",
+    "author": [
+      {
+        "name": "cn3676",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "开源仓库喵!",
+      "url": "https://github.com/xiatou-starrail/bandkit-pack",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb11": {
+      "version": "0.3.5",
+      "file_name": "downloads/bandkit_pack-0.3.5(5).canopus",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.3.5",
+          "content": "- 手环的「资源包」页可以卸载当前包了，点两次确认，卸完卡面立刻回原厂，功能暂不完善喵!后续更新喵(=¯ω¯=)\n- 助手加了「卸载手环上的资源包」按钮喵!\n- 终于修好了跟 Corona 这类同样替换 open 槽的模块可以叠着用，不会互相顶掉的问题喵!\n- 换了新杂鱼图标喵!"
+        }
+      ],
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33",
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "0.3.5",
+      "file_name": "downloads/bandkit_pack-0.3.5(5).canopus",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.3.5",
+          "content": "- 手环的「资源包」页可以卸载当前包了，点两次确认，卸完卡面立刻回原厂，功能暂不完善喵!后续更新喵(=¯ω¯=)\n- 助手加了「卸载手环上的资源包」按钮喵!\n- 终于修好了跟 Corona 这类同样替换 open 槽的模块可以叠着用，不会互相顶掉的问题喵!\n- 换了新杂鱼图标喵!"
+        }
+      ],
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33",
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    },
+    "xmb10nfc": {
+      "version": "0.3.5",
+      "file_name": "downloads/bandkit_pack-0.3.5(5).canopus",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.3.5",
+          "content": "- 手环的「资源包」页可以卸载当前包了，点两次确认，卸完卡面立刻回原厂，功能暂不完善喵!后续更新喵(=¯ω¯=)\n- 助手加了「卸载手环上的资源包」按钮喵!\n- 终于修好了跟 Corona 这类同样替换 open 槽的模块可以叠着用，不会互相顶掉的问题喵!\n- 换了新杂鱼图标喵!"
+        }
+      ],
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33",
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "0.3.5",
+      "file_name": "downloads/bandkit_pack-0.3.5(5).canopus",
+      "versionCode": 11,
+      "updatelogs": [
+        {
+          "version": "0.3.5",
+          "content": "- 手环的「资源包」页可以卸载当前包了，点两次确认，卸完卡面立刻回原厂，功能暂不完善喵!后续更新喵(=¯ω¯=)\n- 助手加了「卸载手环上的资源包」按钮喵!\n- 终于修好了跟 Corona 这类同样替换 open 槽的模块可以叠着用，不会互相顶掉的问题喵!\n- 换了新杂鱼图标喵!"
+        }
+      ],
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33",
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "canopusManager": {
+      "minVersion": "2.1.1"
+    },
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "BandKit 助手"
+        }
+      ]
+    }
+  }
+}
